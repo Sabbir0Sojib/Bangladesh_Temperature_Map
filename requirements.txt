@@ -1,0 +1,8 @@
+geopandas
+shapely
+scipy
+matplotlib
+pandas
+numpy
+requests
+ipywidgets
